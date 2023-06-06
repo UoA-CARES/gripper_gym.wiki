@@ -1,21 +1,3 @@
-### Environment configurations - env_xDOF_config_IDx.json
-```
-env_type: 0 for rotational task, 1 for translation task
-
-camera_id: Camera port id, run ffplay /dev/video0 to check ID
-blindable: Can camera be blinded by gripper, 0: no, 1: yes
-observation_type: How gripper observe the gripper and world (aka get its states) 0: servo, 1: aruco, 2: servo & aruco, 3: image(TBC)
-action_type: type of gripper control "velocity" or "position"
-    
-goal_selection_method: 0: fixed goal position, 1: relative to current position
-
-marker_size: size of aruco marker in mm
-noise_tolerance: difference between actual position and observed position
-
-camera_matrix: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt",
-camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt"
-```
-
 ### Gripper configurations - gripper_xDOF_config_IDx.json
 ```
 "gripper_type": 0: U2D2, 1: Arduino
@@ -36,3 +18,53 @@ camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/
 "home_sequence": gripper home position, and a pre-home sequence when gripper can't go directly home. 2D array containing servo positions
 ```
 
+### Environment configurations - env_xDOF_config_IDx.json
+```
+env_type: 0 for rotational task, 1 for translation task
+
+camera_id: Camera port id, run ffplay /dev/video0 to check ID
+blindable: Can camera be blinded by gripper, 0: no, 1: yes
+observation_type: How gripper observe the gripper and world (aka get its states) 0: servo, 1: aruco, 2: servo & aruco, 3: image(TBC)
+action_type: type of gripper control "velocity" or "position"
+    
+goal_selection_method: 0: fixed goal position, 1: relative to current position
+
+marker_size: size of aruco marker in mm
+noise_tolerance: difference between actual position and observed position
+
+camera_matrix: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt",
+camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt"
+```
+
+### Object configurations - IDx.json
+```
+"object_type": currently "magnet" or "servo"
+"object_observation_mode": how gripper gets object state, "actual" or "observed"
+"object_marker_id": aruco marker ID on the object
+
+"device_name": Arduino board for magnet, can be found using arduino IDE e.g."/dev/ttyACM0"
+"baudrate": object communication baudrate, set to 115200 inn target object file
+```
+
+### Learning configurations - learning_config_example.json
+```
+"algorithm": for training e.g. "TD3"
+"seed": 456
+"batch_size": 100,
+"buffer_capacity": 1000000,
+"episode_horizont": number of steps per episode
+
+"G": 10,
+"plot_freq": plot data every # episode
+"max_steps_exploration": number of exploration steps
+"max_steps_training": number of total training steps
+
+"actor_lr": 1e-3,
+"critic_lr": 1e-3,
+"gamma": 0.98,
+"tau": 0.005,
+
+"min_noise": 0.01,
+"noise_decay": 0.9999,
+"noise_scale": 0.10
+```
