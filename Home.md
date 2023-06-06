@@ -11,7 +11,6 @@ python3 training_loop.py
 
 For further instruction and explanation see:
 - [Configurations](https://github.com/UoA-CARES/Gripper-Code/wiki/Configurations-File)
-- env: current ones: rotation and translation. can extend environment for different tasks but changing choose goal and reward function
-- network is where you can play around with your own ideas
+- [Environments](https://github.com/UoA-CARES/Gripper-Code/wiki/Environments)
 - training_loop.py
 - to test and play with gripper - gripper example
