@@ -54,7 +54,7 @@ camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/
 "buffer_capacity": 1000000,
 "episode_horizont": number of steps per episode
 
-"G": 10,
+"G": number of times it learns each training
 "plot_freq": plot data every # episode
 "max_steps_exploration": number of exploration steps
 "max_steps_training": number of total training steps
