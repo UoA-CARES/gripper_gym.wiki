@@ -1,0 +1,1 @@
+To test and play with gripper - gripper example
