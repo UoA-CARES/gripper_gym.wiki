@@ -15,7 +15,7 @@
 "min_values": gripper minimum boundary position, an num_motor size array
 "max_values": gripper maximum boundary position, an num_motor size array
 
-"home_sequence": gripper home position, and a pre-home sequence when gripper can't go directly home. 2D array containing servo positions
+"home_sequence": gripper home position, and optional pre-home sequence when gripper can't go directly home. 2D array containing servo positions
 ```
 
 ### Environment configurations - env_xDOF_config_IDx.json
