@@ -22,10 +22,10 @@
 ```
 env_type: 0 for rotational task, 1 for translation task
 
-camera_id: Camera port id, run ffplay /dev/video0 to check ID
+camera_id: Camera port id, run ffplay /dev/video_ to check ID, e.g. 0
 blindable: Can camera be blinded by gripper, 0: no, 1: yes
-observation_type: How gripper observe the gripper and world (aka get its states) 0: servo, 1: aruco, 2: servo & aruco, 3: image(TBC)
-action_type: type of gripper control "velocity" or "position"
+observation_type: How gripper observe itself and world (aka get its states) 0: servo, 1: aruco, 2: servo & aruco, 3: image(TBC)
+action_type: type of gripper control, "velocity" or "position"
     
 goal_selection_method: 0: fixed goal position, 1: relative to current position
 
@@ -39,11 +39,11 @@ camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/
 ### Object configurations - IDx.json
 ```
 "object_type": currently "magnet" or "servo"
-"object_observation_mode": how gripper gets object state, "actual" or "observed"
+"object_observation_mode": how gripper gets object state, "actual"(servo or magnet) or "observed"(camera aruco marker)
 "object_marker_id": aruco marker ID on the object
 
 "device_name": Arduino board for magnet, can be found using arduino IDE e.g."/dev/ttyACM0"
-"baudrate": object communication baudrate, set to 115200 inn target object file
+"baudrate": object communication baudrate, set to 115200 in target object file
 ```
 
 ### Learning configurations - learning_config_example.json
