@@ -10,6 +10,6 @@ python3 training_loop.py
 ```
 
 For further instruction and explanation see:
-- [Configurations](https://github.com/UoA-CARES/Gripper-Code/wiki/Configurations-File)
+- [Configurations](https://github.com/UoA-CARES/Gripper-Code/wiki/Configuration-Files)
 - [Environments](https://github.com/UoA-CARES/Gripper-Code/wiki/Environments)
 - [Gripper functions](https://github.com/UoA-CARES/Gripper-Code/wiki/Gripper-Functions)
