@@ -20,7 +20,7 @@
 
 ### Environment configurations - env_xDOF_config_IDx.json
 ```
-env_type: 0 for rotational task, 1 for translation task
+env_type: 0 for [rotational](https://github.com/UoA-CARES/Gripper-Code/wiki/Environments#rotation-task) task, 1 for [translation](https://github.com/UoA-CARES/Gripper-Code/wiki/Environments#translation-task) task
 
 camera_id: Camera port id, run ffplay /dev/video0 to check ID
 blindable: Can camera be blinded by gripper, 0: no, 1: yes
