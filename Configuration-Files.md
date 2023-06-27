@@ -62,7 +62,7 @@ camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/
 "actor_lr": 1e-3,
 "critic_lr": 1e-3,
 "gamma": 0.98,
-"tau": 0.005, # does not apply for PPO
+"tau": 0.005, # Does not apply for PPO
 
 "min_noise": 0.01,
 "noise_decay": 0.9999,
