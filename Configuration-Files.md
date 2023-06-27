@@ -66,5 +66,5 @@ camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/
 
 "min_noise": 0.01,
 "noise_decay": 0.9999,
-"noise_scale": 0.10
+"noise_scale": 0.10 # Only applies to TD3
 ```
