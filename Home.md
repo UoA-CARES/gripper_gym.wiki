@@ -1,6 +1,6 @@
 Welcome to the Gripper-Code wiki!
 
-To start running the grippers for training, run the command below with your congif file paths.
+To start running the grippers for training, run the command below with your config file paths.
 ```
 python3 training_loop.py 
 --learning_config /home/anyone/gripper_local_storage/config/learning_config_ID1.json 
