@@ -4,6 +4,7 @@
 "gripper_id": Can be defined to whatever number, make sure all gripper ids are different
 "device_name": this can be checked in dynamixel wizard e.g. "/dev/ttyUSB1"
 "baudrate": servo communication baudrate
+"servo_type": type of servo being used for the gripper e.g. "XL-320" or "XC330-T288-T"
 
 "torque_limit": max torque for each servo, should be around 200 for safety
 "speed_limit":  max speed limit for each servo, should be around 200 for low torque object
