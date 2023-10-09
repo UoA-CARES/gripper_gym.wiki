@@ -5,6 +5,7 @@
 "device_name": this can be checked in dynamixel wizard e.g. "/dev/ttyUSB1"
 "baudrate": servo communication baudrate
 "servo_type": type of servo being used for the gripper e.g. "XL-320" or "XC330-T288-T"
+"action_type": type of gripper control, "velocity" or "position"
 
 "torque_limit": max torque for each servo, should be around 200 for safety
 "speed_limit":  max speed limit for each servo, should be around 200 for low torque object
@@ -21,20 +22,19 @@
 
 ### Environment configurations - env_xDOF_config_IDx.json
 ```
-env_type: 0 for rotational task, 1 for translation task
+"env_type": 0 for rotational task, 1 for translation task
 
-camera_id: Camera port id, run ffplay /dev/video_ to check ID, e.g. 0
-blindable: Can camera be blinded by gripper, 0: no, 1: yes
-observation_type: How gripper observe itself and world (aka get its states) 0: servo, 1: aruco, 2: servo & aruco, 3: image(TBC)
-action_type: type of gripper control, "velocity" or "position"
+"camera_id": Camera port id, run ffplay /dev/video_ to check ID, e.g. 0
+"blindable": Can camera be blinded by gripper, 0: no, 1: yes
+"observation_type": How gripper observe itself and world (aka get its states) 0: servo, 1: aruco, 2: servo & aruco, 3: image(TBC)
     
-goal_selection_method: 0: fixed goal position, 1: 90 degrees relative to current position, 2: 180 degrees relative to current position, 3: 270 degrees relative to current position, 4: Value between 30-330 degrees relative to current position on new episode, 5: 90, 180, or 270 degrees relative to current position on new episode
+"goal_selection_method": 0: fixed goal position, 1: 90 degrees relative to current position, 2: 180 degrees relative to current position, 3: 270 degrees relative to current position, 4: Value between 30-330 degrees relative to current position on new episode, 5: 90, 180, or 270 degrees relative to current position on new episode
 
-marker_size: size of aruco marker in mm
-noise_tolerance: difference between actual position and observed position
+"marker_size": size of aruco marker in mm
+"noise_tolerance": difference between actual position and observed position
 
-camera_matrix: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt",
-camera_distortion: "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt"
+"camera_matrix": "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt",
+"camera_distortion": "/home/anyone/workspace/Gripper-Code/scripts/config_examples/camera_distortion.txt"
 ```
 
 ### Object configurations - IDx.json
