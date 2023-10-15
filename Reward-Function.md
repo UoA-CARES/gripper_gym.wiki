@@ -1,4 +1,4 @@
-# Reward Function for Rotation Environment
+## Reward Function for Rotation Environment
 The reward function for the rotation environment is found in the file `RotationEnvironment.py` in the function `reward_function`.
 
 At each step, the agent’s reward is determined by this reward function.
